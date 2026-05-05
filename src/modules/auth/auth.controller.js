@@ -261,7 +261,7 @@ export const signupDoctor = async (req, res, next) => {
   });
 
   // Send verification email
-  const frontendUrl = process.env.FRONTEND_URL || 'http://localhost:5173';
+  const frontendUrl = process.env.FRONTEND_URL || 'https://nfchealthcare.ddns.net/verify/${token}';
   await sendEmail({
     to: email,
     subject: "Verify your Doctor Account",
